@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kebocoran Data — Panduan & Pencegahan</title>
+  <meta name="description" content="Materi lengkap tentang kebocoran data: apa itu, penyebab, dampak, langkah tanggap, dan pencegahan." />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#9aa4b2;--accent:#3b82f6;--accent-2:#06b6d4;--glass: rgba(255,255,255,0.04)}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:linear-gradient(180deg,#071129 0%, #071428 40%), var(--bg); color:#e6eef8; -webkit-font-smoothing:antialiased}
+    a{color:var(--accent); text-decoration:none}
+    header{padding:28px 24px; display:flex; gap:16px; align-items:center; justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;font-weight:700;color:white}
+    nav{display:flex;gap:14px;align-items:center}
+    nav a{padding:8px 12px;border-radius:8px;background:transparent;color:var(--muted);font-size:14px}
+    nav a.cta{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:white}
+
+    .container{max-width:1100px;margin:0 auto;padding:20px}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;padding:36px 0}
+    .hero h1{font-size:36px;margin:0 0 12px;line-height:1.05}
+    .hero p{margin:0 0 18px;color:var(--muted);font-size:16px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+
+    .stats{display:flex;gap:12px;margin-top:12px}
+    .stat{flex:1;padding:12px;border-radius:10px;background:var(--glass);text-align:center}
+    .stat h3{margin:0;font-size:18px}
+    .stat p{margin:6px 0 0;color:var(--muted);font-size:13px}
+
+    .feature-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px}
+    .feature{display:flex;gap:12px;align-items:flex-start}
+    .feature .icon{width:44px;height:44;border-radius:10px;background:rgba(255,255,255,0.03);display:flex;align-items:center;justify-content:center;font-weight:700}
+
+    /* Sections */
+    section{padding:36px 0;border-top:1px solid rgba(255,255,255,0.02)}
+    h2{margin:0 0 12px;font-size:22px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .list{line-height:1.5;color:var(--muted)}
+
+    .timeline{display:flex;flex-direction:column;gap:10px}
+    .timeline .step{display:flex;gap:12px;align-items:flex-start}
+    .step .num{width:36px;height:36;border-radius:9px;background:rgba(255,255,255,0.04);display:flex;align-items:center;justify-content:center;font-weight:700}
+
+    footer{padding:28px 24px;color:var(--muted);font-size:14px}
+
+    /* Quiz */
+    .quiz .q{margin-bottom:12px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,0.06);cursor:pointer}
+    .btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#071428;border:none}
+
+    /* Responsive */
+    @media (max-width:980px){.hero{grid-template-columns:1fr;}.grid-3{grid-template-columns:1fr}.feature-list{grid-template-columns:1fr}.stats{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <header class="container">
+    <div class="brand">
+      <div class="logo">KD</div>
+      <div>
+        <div style="font-weight:700">Kebocoran Data</div>
+        <div style="font-size:13px;color:var(--muted)">Panduan — Tanggap & Pencegahan</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#about">Tentang</a>
+      <a href="#causes">Penyebab</a>
+      <a href="#response">Respon</a>
+      <a href="#prevent">Pencegahan</a>
+      <a href="#quiz" class="cta">Kuiz Singkat</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>Kenali & Cegah Kebocoran Data — Panduan Praktis untuk Individu dan Organisasi</h1>
+        <p>Ringkasan lengkap tentang apa itu kebocoran data, penyebab umum, langkah tanggap darurat, dan praktik terbaik untuk mencegahnya. Cocok untuk presentasi, pelatihan, atau dokumentasi internal.</p>
+        <div class="card">
+          <strong>Apa yang akan kamu dapat:</strong>
+          <ul style="margin:10px 0 0;color:var(--muted);padding-left:18px">
+            <li>Definisi & contoh</li>
+            <li>Checklist respon insiden</li>
+            <li>Template notifikasi pelanggan</li>
+            <li>Kuiz interaktif untuk pelatihan</li>
+          </ul>
+          <div style="margin-top:14px;display:flex;gap:8px;">
+            <a class="btn primary" href="#response">Mulai Tanggap Insiden</a>
+            <a class="btn" href="#prevent">Pelajari Pencegahan</a>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div class="stat card">
+            <h3>Jenis Data</h3>
+            <p>Pribadi, finansial, kesehatan, kredensial</p>
+          </div>
+          <div class="stat card">
+            <h3>Penyebab Utama</h3>
+            <p>Phishing, misconfig, insider, vendor</p>
+          </div>
+          <div class="stat card">
+            <h3>Langkah Cepat</h3>
+            <p>Isolasi → Kunci akses → Notifikasi</p>
+          </div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card">
+          <h3 style="margin-top:0">Quick Tips</h3>
+          <ol style="color:var(--muted);padding-left:18px;">
+            <li>Gunakan password manager</li>
+            <li>Aktifkan MFA</li>
+            <li>Jangan simpan data sensitif di repo publik</li>
+            <li>Backup terisolasi</li>
+          </ol>
+        </div>
+
+        <div class="card" style="margin-top:12px;text-align:center">
+          <img src="https://images.unsplash.com/photo-1555967528-66b1f3d7a3b8?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=8a2f1c4b1e5c8b7c9b1b2b3a6c7d8e9f" alt="security" style="width:100%;border-radius:8px;display:block"/>
+          <div style="font-size:13px;color:var(--muted);margin-top:8px">Ilustrasi keamanan data</div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="about" class="card">
+      <h2>Apa itu Kebocoran Data?</h2>
+      <p class="list">Kebocoran data terjadi ketika informasi sensitif, pribadi, atau rahasia diakses atau disebarkan tanpa izin. Ini dapat berupa kebocoran digital (mis. database yang diretas) dan kebocoran fisik (mis. dokumen hilang).</p>
+    </section>
+
+    <section id="causes">
+      <h2>Penyebab Umum</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Serangan Siber</h3>
+          <p class="list">Phishing, malware (termasuk ransomware), SQL injection, credential stuffing, zero-day exploit.</p>
+        </div>
+        <div class="card">
+          <h3>Konfigurasi & Infrastuktur</h3>
+          <p class="list">Bucket cloud publik, database tanpa autentikasi, firewall/ACL salah konfigurasi.</p>
+        </div>
+        <div class="card">
+          <h3>Kesalahan Manusia & Vendor</h3>
+          <p class="list">Pengiriman dokumen ke alamat salah, perangkat yang hilang, vendor yang terkompromi.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="response">
+      <h2>Langkah Tanggap Darurat (Incident Response)</h2>
+      <div class="timeline card">
+        <div class="step"><div class="num">1</div><div><strong>Identifikasi & Isolasi</strong><div class="list">Tentukan sistem yang terdampak, hentikan akses, isolasi jaringan bila perlu.</div></div></div>
+        <div class="step"><div class="num">2</div><div><strong>Tutup Celah</strong><div class="list">Ubah kredensial, cabut kunci API yang bocor, tutup konfigurasi publik.</div></div></div>
+        <div class="step"><div class="num">3</div><div><strong>Koordinasi Tim</strong><div class="list">Aktifkan tim IR: IT, Legal, Komunikasi, HR, dan pihak ketiga jika perlu.</div></div></div>
+        <div class="step"><div class="num">4</div><div><strong>Notifikasi</strong><div class="list">Beritahukan regulator dan individu yang terdampak sesuai peraturan.</div></div></div>
+        <div class="step"><div class="num">5</div><div><strong>Pemulihan & Post-mortem</strong><div class="list">Pulihkan dari backup, patch, lakukan forensic, dan perbarui kebijakan.</div></div></div>
+      </div>
+    </section>
+
+    <section id="prevent">
+      <h2>Pencegahan & Praktik Terbaik</h2>
+      <div class="feature-list">
+        <div class="card feature">
+          <div class="icon">E</div>
+          <div>
+            <strong>Enkripsi</strong>
+            <p class="list">Enkripsi data di rest dan saat transit (TLS) melindungi data walau disadap.</p>
+          </div>
+        </div>
+
+        <div class="card feature">
+          <div class="icon">A</div>
+          <div>
+            <strong>Akses Terbatas</strong>
+            <p class="list">Principle of least privilege, MFA, rotasi kunci dan audit akses.</p>
+          </div>
+        </div>
+
+        <div class="card feature">
+          <div class="icon">P</div>
+          <div>
+            <strong>Patching</strong>
+            <p class="list">Perbarui OS, dependency, dan aplikasi secara berkala; lakukan vulnerability scan.</p>
+          </div>
+        </div>
+
+        <div class="card feature">
+          <div class="icon">B</div>
+          <div>
+            <strong>Backup Aman</strong>
+            <p class="list">Simpan backup terisolasi dan pertimbangkan immutable backups untuk proteksi ransomware.</p>
+          </div>
+        </div>
+
+        <div class="card feature">
+          <div class="icon">L</div>
+          <div>
+            <strong>Logging & Monitoring</strong>
+            <p class="list">Aktifkan log, SIEM, dan alert untuk mendeteksi exfiltration data lebih cepat.</p>
+          </div>
+        </div>
+
+        <div class="card feature">
+          <div class="icon">T</div>
+          <div>
+            <strong>Pelatihan</strong>
+            <p class="list">Latihan phishing, tabletop exercises untuk tim dan kebijakan vendor.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Checklist cepat untuk organisasi</h2>
+      <ul class="list" style="padding-left:18px">
+        <li>Audit akses dan hapus akun tidak aktif</li>
+        <li>Konfirmasi enkripsi di storage & transit</li>
+        <li>Uji backup & recovery secara berkala</li>
+        <li>Implementasi MFA untuk semua staf</li>
+        <li>Atur vendor risk management & NDA</li>
+      </ul>
+    </section>
+
+    <section id="quiz" class="card quiz">
+      <h2>Kuiz Singkat</h2>
+      <div class="q"><strong>1.</strong> Sebutkan tiga tanda kebocoran data?</div>
+      <div class="q"><strong>2.</strong> Mengapa backup immutable penting?</div>
+      <div class="q"><strong>3.</strong> Langkah pertama apa saat mendeteksi akses tidak sah?</div>
+      <p style="color:var(--muted)">Jawaban: 1) Trafik abnormal, file di forum gelap, login anomali. 2) Tidak bisa diubah sehingga aman dari ransomware. 3) Identifikasi dan isolasi.</p>
+    </section>
+
+    <section class="card">
+      <h2>Template Notifikasi Singkat untuk Pelanggan</h2>
+      <p class="list">Subjek: Pemberitahuan Kejadian Keamanan Data — [Tanggal]</p>
+      <p class="list">Isi singkat: Kami mendeteksi insiden yang berpotensi mempengaruhi data Anda. Kami telah melakukan langkah-langkah untuk mengamankan sistem dan menyelidiki kejadian ini. Tidak ada bukti penggunaan data Anda saat ini. Jika Anda khawatir, silakan hubungi [support@domain].</p>
+    </section>
+
+    <section class="card">
+      <h2>Ingin versi siap-pakai untuk Google Sites?</h2>
+      <p class="list">Saya sudah membuat file HTML yang lengkap di canvas (lihat nama dokumen). Kamu punya dua pilihan:</p>
+      <ol class="list" style="padding-left:18px">
+        <li>Upload file HTML ke GitHub Pages atau hosting lain lalu embed ke Google Sites dengan iframe.</li>
+        <li>Salin teks dan gambar dari halaman ini ke Google Sites menggunakan blok teks/gambar untuk hasil yang responsive dan mudah diedit.</li>
+      </ol>
+      <div style="margin-top:12px">
+        <a class="btn primary" href="#" onclick="alert('Untuk export: unduh sumber HTML dari canvas lalu unggah ke hosting (mis. GitHub Pages).')">Butuh bantuan export → klik</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+        <div>© Kebocoran Data — Materi Edukasi • Dibuat untuk keperluan pelatihan</div>
+        <div style="color:var(--muted)">Butuh slide PPT atau poster? Tanyakan, saya buatkan.</div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
